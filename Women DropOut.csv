@@ -1,0 +1,650 @@
+﻿School,Gender,Age,Address,Family_Size,Parent_Occupation,Parent_Education,Study_Time,School_Support,Family_Support,Attended_Nursery,Wants_Higher_Education,Grade_1,Grade_2,Final_Grade,Family_Income,Dropped_Out
+Carmel,Female,18,Banglore,GT3,Farming,Less educated,2,yes,no,yes,yes,0,11,11,Low,yes
+SVCS,Female,17,Banglore,GT3,Self Employee,Educated,2,no,yes,no,yes,9,11,11,Medium,yes
+Jeevodaya,Female,15,Banglore,LE3,Construction worker,Less educated,2,yes,no,yes,yes,12,13,12,Medium,yes
+RVPB,Female,15,Banglore,GT3,contractor,Educated,3,no,yes,yes,yes,14,14,14,High,yes
+HHS,Female,16,Banglore,GT3, Truck Driver,Educated,2,no,yes,yes,yes,11,13,13,,yes
+VVHPS,Male,16,Banglore,LE3,Agriculture Worker,Educated,2,no,yes,yes,yes,12,12,13,Low,NO
+PragnaGurukula,Male,16,Banglore,LE3,Carpenter,Less educated,2,no,no,yes,yes,13,12,13,Medium,No
+PVEMS,Female,17,Banglore,GT3,Provision Business,Educated,2,yes,yes,yes,yes,10,13,13,Medium,No
+Presentation,Male,15,Banglore,LE3,Hotel Business,Educated,2,no,yes,yes,yes,15,16,17,Medium,No
+De paul,Male,15,Mysuru,GT3,Tailor,Educated,2,no,yes,yes,yes,12,12,13,,No
+St Arnalds,Female,15,Mysuru,GT3,Fish Harvesting,Educated,2,no,yes,yes,yes,14,14,14,Low,No
+st marry's,Female,15,Mysuru,GT3,Water supply tanker,Educated,3,no,yes,yes,yes,10,12,13,,yes
+Govt school ,Male,15,Mysuru,LE3,House cleaning,Educated,1,no,yes,yes,yes,12,13,12,Low,yes
+Carmel,Male,15,Mysuru,GT3,Farming,Educated,2,no,yes,yes,yes,12,12,13,Low,yes
+SVCS,Male,15,Mysuru,GT3,Self Employee,Educated,3,no,yes,yes,yes,14,14,15,Medium,yes
+Jeevodaya,Female,16,Mandya,GT3,Construction worker,Educated,1,no,yes,yes,yes,17,17,17,Medium,yes
+RVPB,Female,16,Mandya,GT3,contractor,Educated,3,no,yes,yes,yes,13,13,14,High,yes
+HHS,Female,16,Mandya,GT3, Truck Driver,Educated,2,yes,yes,yes,yes,13,14,14,,No
+VVHPS,Female,17,Mandya,GT3,Agriculture Worker,Educated,1,no,yes,yes,yes,8,8,7,Low,No
+PragnaGurukula,Female,16,Mandya,LE3,Carpenter,Less educated,1,no,no,yes,yes,12,12,12,Medium,No
+PVEMS,Female,15,Mandya,GT3,Provision Business,Less educated,2,no,no,yes,yes,12,13,14,Medium,No
+Presentation,Female,15,Mandya,GT3,Hotel Business,Educated,1,no,yes,yes,yes,11,12,12,Medium,NO
+De paul,Female,16,Mandya,LE3,Tailor,Less educated,2,no,no,yes,yes,12,13,14,,No
+St Arnalds,Female,16,Mandya,LE3,Fish Harvesting,Educated,2,no,yes,yes,yes,10,10,10,Low,yes
+st marry's,Female,15,Mandya,GT3,Water supply tanker,Educated,3,yes,yes,yes,yes,10,11,10,,yes
+Govt school ,Female,16,Mandya,GT3,Farming,Educated,1,no,yes,no,yes,10,11,12,Low,yes
+Carmel,Female,15,Mandya,GT3,Self Employee,Educated,1,no,yes,yes,yes,11,12,12,Medium,yes
+SVCS,Female,15,Mandya,GT3,Construction worker,Less educated,1,no,no,yes,yes,11,11,11,Medium,yes
+Jeevodaya,Female,16,Mandya,LE3,contractor,Educated,2,yes,yes,yes,yes,12,12,13,High,yes
+RVPB,Female,16,Mandya,GT3, Truck Driver,Educated,2,no,yes,yes,yes,12,11,12,,No
+HHS,Female,15,Mandya,GT3,Agriculture Worker,Educated,2,no,yes,no,yes,10,11,11,Low,No
+VVHPS,Female,15,Mandya,GT3,Carpenter,Educated,2,no,yes,yes,yes,15,15,15,Medium,No
+PragnaGurukula,Male,15,Mandya,GT3,Provision Business,Educated,2,no,yes,yes,yes,13,14,15,Medium,No
+PVEMS,Male,15,Mandya,LE3,Hotel Business,Less educated,2,no,no,no,yes,13,12,12,Medium,No
+Presentation,Male,16,Mandya,GT3,Tailor,Educated,1,no,yes,no,yes,12,12,12,,yes
+De paul,Female,15,Mandya,GT3,Fish Harvesting,Educated,1,no,yes,yes,yes,11,11,11,Low,yes
+St Arnalds,Male,15,Mandya,LE3,Water supply tanker,Educated,3,no,yes,yes,yes,14,14,14,,yes
+st marry's,Male,16,Mandya,GT3,House cleaning,Educated,3,no,yes,yes,yes,13,13,13,Low,yes
+Govt school ,Female,15,Mandya,GT3,Farming,Educated,3,yes,yes,yes,yes,11,12,12,Low,yes
+Carmel,Female,15,Mandya,GT3,Self Employee,Educated,1,yes,yes,yes,yes,14,13,12,Medium,yes
+SVCS,Female,16,Mandya,LE3,Construction worker,Educated,2,no,yes,no,yes,11,11,10,Medium,yes
+Jeevodaya,Male,15,Mandya,LE3,contractor,Educated,1,no,yes,no,yes,10,11,11,High,yes
+RVPB,Male,15,Mandya,GT3, Truck Driver,Educated,2,no,yes,yes,yes,14,15,15,,yes
+HHS,Male,15,Mandya,GT3,Agriculture Worker,Educated,1,yes,yes,yes,yes,9,10,10,Low,yes
+VVHPS,Female,16,Mandya,LE3,Carpenter,Less educated,2,yes,no,yes,yes,10,11,11,Medium,yes
+PragnaGurukula,Female,15,Mandya,LE3,Provision Business,Educated,2,yes,yes,yes,yes,10,11,11,Medium,yes
+PVEMS,Female,16,Mandya,LE3,Hotel Business,Educated,2,no,yes,yes,yes,13,12,13,Medium,yes
+Presentation,Male,16,Mandya,GT3,Tailor,Less educated,4,no,no,yes,yes,17,17,17,,yes
+De paul,Male,15,Mandya,GT3,Fish Harvesting,Educated,2,no,yes,yes,yes,11,12,13,Low,yes
+St Arnalds,Female,15,Mandya,GT3,Water supply tanker,Educated,2,yes,yes,no,yes,13,12,12,,yes
+st marry's,Female,16,Mandya,LE3,House cleaning,Educated,2,no,yes,yes,yes,14,13,13,Low,yes
+Govt school ,Female,15,Mandya,LE3,Farming,Educated,2,no,yes,yes,yes,16,14,16,Low,yes
+Carmel,Male,15,Mandya,LE3,Self Employee,Less educated,1,no,no,yes,yes,10,9,9,Medium,yes
+SVCS,Female,15,Mandya,GT3,Construction worker,Educated,1,yes,yes,yes,yes,13,12,12,Medium,yes
+Jeevodaya,Female,15,Mandya,LE3,contractor,Less educated,1,no,no,yes,yes,13,12,13,High,yes
+RVPB,Female,16,Mandya,GT3, Truck Driver,Less educated,2,no,no,yes,yes,12,13,12,,yes
+HHS,Female,15,Mandya,GT3,Agriculture Worker,Educated,2,no,yes,yes,yes,15,14,15,Low,yes
+VVHPS,Male,15,Mandya,GT3,Carpenter,Educated,2,no,yes,yes,yes,15,15,16,Medium,yes
+PragnaGurukula,Male,15,Mandya,LE3,Provision Business,Educated,2,yes,yes,yes,yes,14,13,14,Medium,yes
+PVEMS,Female,16,Mandya,GT3,Hotel Business,Educated,2,no,yes,yes,yes,16,15,16,Medium,yes
+Presentation,Female,16,Mandya,GT3,Tailor,Educated,2,no,yes,yes,yes,17,16,16,,yes
+De paul,Female,16,Mandya,GT3,Fish Harvesting,Educated,1,yes,yes,no,yes,10,10,16,Low,yes
+St Arnalds,Female,16,Mandya,LE3,Water supply tanker,Less educated,2,yes,no,yes,yes,13,13,10,,yes
+st marry's,Female,16,Mandya,GT3,House cleaning,Educated,3,yes,yes,yes,yes,14,13,13,Low,yes
+Govt school ,Female,15,Mandya,LE3,Farming,Less educated,2,yes,no,yes,yes,13,12,12,Low,yes
+Carmel,Female,16,Mandya,LE3,Self Employee,Educated,2,no,yes,yes,yes,16,15,16,Medium,yes
+SVCS,Male,15,Mandya,GT3,Construction worker,Educated,4,no,yes,no,yes,11,12,12,Medium,yes
+Jeevodaya,Female,16,Mandya,GT3,contractor,Educated,4,yes,yes,yes,yes,10,9,10,High,yes
+RVPB,Female,15,Mandya,LE3, Truck Driver,Educated,2,yes,yes,yes,yes,11,10,11,,yes
+HHS,Female,15,Mandya,LE3,Agriculture Worker,Educated,4,no,yes,no,yes,15,15,15,Low,yes
+VVHPS,Male,16,udupi,GT3,Carpenter,Educated,4,no,yes,yes,yes,13,11,11,Medium,yes
+PragnaGurukula,Male,15,udupi,GT3,Provision Business,Less educated,4,no,no,yes,yes,11,9,10,Medium,yes
+PVEMS,Female,15,udupi,GT3,Hotel Business,Educated,2,yes,yes,no,yes,13,11,11,Medium,yes
+Presentation,Male,16,udupi,GT3,Tailor,Less educated,1,no,no,yes,yes,13,13,14,,yes
+De paul,Female,16,udupi,GT3,Fish Harvesting,Educated,2,yes,yes,yes,yes,11,11,11,Low,yes
+St Arnalds,Male,15,udupi,GT3,Water supply tanker,Educated,2,no,yes,yes,yes,11,11,11,,yes
+st marry's,Male,15,udupi,GT3,House cleaning,Less educated,4,no,no,yes,yes,12,11,11,Low,yes
+Govt school ,Female,16,udupi,GT3,Farming,Less educated,4,no,no,yes,yes,13,13,13,Low,yes
+Carmel,Male,17,udupi,GT3,Self Employee,Educated,1,yes,yes,yes,no,9,9,10,Medium,yes
+SVCS,Female,16,udupi,GT3,Construction worker,Educated,2,no,yes,yes,yes,12,11,11,Medium,yes
+Jeevodaya,Male,15,udupi,GT3,contractor,Educated,1,yes,yes,no,yes,11,11,12,High,yes
+RVPB,Male,15,udupi,GT3, Truck Driver,Less educated,3,yes,no,no,yes,10,9,9,,yes
+HHS,Female,15,udupi,LE3,Agriculture Worker,Educated,2,no,yes,yes,yes,12,11,11,Low,yes
+VVHPS,Male,15,udupi,LE3,Carpenter,Less educated,2,no,no,yes,yes,13,12,13,Medium,yes
+PragnaGurukula,Female,15,udupi,GT3,Provision Business,Educated,2,no,yes,no,yes,13,12,12,Medium,yes
+PVEMS,Female,15,udupi,GT3,Hotel Business,Less educated,2,no,no,yes,yes,12,11,12,Medium,yes
+Presentation,Female,16,udupi,LE3,Tailor,Educated,2,no,yes,yes,yes,13,11,11,,yes
+De paul,Female,15,udupi,GT3,Fish Harvesting,Educated,3,no,yes,yes,yes,15,15,15,Low,yes
+St Arnalds,Male,16,udupi,GT3,Water supply tanker,Less educated,2,no,no,no,yes,12,10,11,,yes
+st marry's,Male,16,udupi,LE3,House cleaning,Educated,2,no,yes,yes,yes,9,9,10,Low,yes
+Govt school ,Female,16,Manglore,GT3,Farming,Educated,3,no,yes,yes,yes,9,11,11,Low,yes
+Carmel,Female,15,Manglore,GT3,Self Employee,Less educated,1,no,no,yes,yes,14,13,13,Medium,yes
+SVCS,Female,16,Manglore,LE3,Construction worker,Educated,2,yes,yes,yes,yes,12,13,12,Medium,yes
+Jeevodaya,Female,16,Manglore,GT3,contractor,Educated,2,no,yes,yes,yes,13,14,14,High,yes
+RVPB,Male,15,Manglore,LE3, Truck Driver,Educated,4,no,yes,yes,yes,11,12,12,,yes
+HHS,Female,15,Manglore,GT3,Agriculture Worker,Educated,4,yes,yes,yes,yes,13,13,13,Low,yes
+VVHPS,Male,16,Manglore,GT3,Carpenter,Educated,1,yes,yes,no,yes,9,11,11,Medium,yes
+PragnaGurukula,Female,16,Manglore,GT3,Provision Business,Educated,2,no,yes,yes,yes,13,12,12,Medium,yes
+PVEMS,Female,16,Manglore,GT3,Hotel Business,Less educated,1,no,no,no,yes,12,13,13,Medium,yes
+Presentation,Female,16,Manglore,GT3,Tailor,Educated,3,yes,yes,yes,yes,12,13,13,,yes
+De paul,Male,16,Manglore,GT3,Fish Harvesting,Educated,1,yes,yes,yes,yes,9,9,8,Low,yes
+St Arnalds,Male,16,Manglore,GT3,Water supply tanker,Educated,3,no,yes,yes,yes,16,16,16,,yes
+st marry's,Male,15,Manglore,GT3,House cleaning,Educated,1,no,yes,no,yes,12,13,12,Low,yes
+Govt school ,Female,15,Manglore,GT3,Farming,Educated,2,yes,yes,yes,yes,11,10,10,Low,yes
+Carmel,Male,15,Manglore,GT3,Self Employee,Educated,2,no,yes,yes,yes,16,16,16,Medium,yes
+SVCS,Female,15,Manglore,GT3,Construction worker,Less educated,4,yes,no,yes,yes,10,10,10,Medium,yes
+Jeevodaya,Female,15,Manglore,GT3,contractor,Educated,4,yes,yes,yes,yes,10,10,10,High,yes
+RVPB,Male,16,Manglore,GT3, Truck Driver,Educated,3,no,yes,yes,yes,13,14,14,,yes
+HHS,Male,15,Manglore,GT3,Agriculture Worker,Educated,4,no,yes,yes,yes,12,10,11,Low,yes
+VVHPS,Female,16,Chamarajanagar,LE3,Carpenter,Educated,3,no,yes,yes,yes,15,15,14,Medium,yes
+PragnaGurukula,Female,15,Chamarajanagar,LE3,Provision Business,Less educated,1,no,no,yes,yes,13,14,14,Medium,yes
+PVEMS,Female,16,Chamarajanagar,GT3,Hotel Business,Educated,3,yes,yes,yes,yes,11,11,11,Medium,yes
+Presentation,Female,16,Chamarajanagar,GT3,Tailor,Less educated,2,yes,no,yes,yes,8,10,10,,yes
+De paul,Female,15,Chamarajanagar,LE3,Fish Harvesting,Less educated,1,no,no,yes,yes,18,17,18,Low,yes
+St Arnalds,Female,15,Chamarajanagar,GT3,Water supply tanker,Less educated,2,no,no,yes,yes,10,9,10,,yes
+st marry's,Female,16,Chamarajanagar,GT3,House cleaning,Educated,2,no,yes,yes,yes,16,14,14,Low,yes
+Govt school ,Female,15,Chamarajanagar,GT3,Farming,Educated,2,no,yes,yes,yes,16,15,16,Low,yes
+Carmel,Female,16,Chamarajanagar,GT3,Self Employee,Less educated,1,no,no,yes,yes,14,14,15,Medium,yes
+SVCS,Female,17,Chamarajanagar,GT3,Construction worker,Educated,2,no,yes,yes,yes,12,11,11,Medium,yes
+Jeevodaya,Female,15,Chamarajanagar,GT3,contractor,Less educated,1,no,no,yes,yes,14,13,14,High,yes
+RVPB,Female,15,Chamarajanagar,GT3, Truck Driver,Less educated,2,no,no,no,yes,14,14,14,,yes
+HHS,Female,15,Chamarajanagar,GT3,Agriculture Worker,Educated,4,no,yes,yes,yes,14,13,13,Low,yes
+VVHPS,Female,16,Chamarajanagar,LE3,Carpenter,Educated,2,no,yes,yes,yes,14,12,13,Medium,yes
+PragnaGurukula,Female,16,Chamarajanagar,GT3,Provision Business,Educated,1,no,yes,yes,yes,12,13,13,Medium,yes
+PVEMS,Female,16,Chamarajanagar,GT3,Hotel Business,Less educated,2,no,no,yes,yes,12,11,11,Medium,yes
+Presentation,Female,15,Chamarajanagar,GT3,Tailor,Less educated,1,yes,no,yes,yes,9,9,9,,yes
+De paul,Female,15,Chamarajanagar,LE3,Fish Harvesting,Less educated,2,yes,no,yes,yes,10,11,11,Low,yes
+St Arnalds,Female,19,Chamarajanagar,GT3,Water supply tanker,Educated,2,no,yes,no,no,9,10,11,,No
+st marry's,Male,16,Mysuru,GT3,House cleaning,Less educated,1,no,no,yes,yes,14,14,15,Low,No
+Govt school ,Male,16,Mysuru,GT3,Farming,Educated,3,no,yes,no,yes,13,12,13,Low,No
+Carmel,Female,15,Mysuru,GT3,Self Employee,Educated,3,no,yes,yes,yes,10,11,12,Medium,No
+SVCS,Female,18,Mysuru,GT3,Construction worker,Educated,2,no,yes,yes,no,10,9,8,Medium,No
+Jeevodaya,Female,17,Mysuru,LE3,contractor,Educated,1,no,yes,yes,yes,11,10,11,High,No
+RVPB,Female,15,Mysuru,GT3, Truck Driver,Educated,1,no,yes,no,yes,11,12,13,,No
+HHS,Female,17,Mysuru,LE3,Farming,Educated,1,no,yes,yes,yes,13,12,12,Low,No
+VVHPS,Female,16,Mysuru,GT3,Self Employee,Less educated,1,no,no,yes,yes,15,13,14,Medium,No
+PragnaGurukula,Male,16,Mysuru,GT3,Construction worker,Less educated,1,no,no,yes,yes,9,9,11,Medium,No
+PVEMS,Female,16,Mysuru,GT3,contractor,Less educated,1,no,no,yes,yes,13,11,11,High,No
+Presentation,Male,15,Mysuru,GT3, Truck Driver,Educated,2,no,yes,yes,yes,12,11,11,,No
+De paul,Female,15,Mysuru,GT3,Agriculture Worker,Educated,3,no,yes,yes,yes,13,14,15,Low,No
+St Arnalds,Male,17,Mysuru,GT3,Carpenter,Less educated,2,no,no,yes,yes,10,9,10,Medium,No
+st marry's,Female,16,Mysuru,GT3,Provision Business,Educated,2,no,yes,yes,yes,14,13,13,Medium,No
+Govt school ,Male,18,Mysuru,LE3,Hotel Business,Less educated,1,no,no,yes,yes,11,11,12,Medium,No
+Carmel,Female,18,Mysuru,GT3,Tailor,Educated,3,no,yes,no,yes,12,11,11,,No
+SVCS,Female,16,Mysuru,GT3,Fish Harvesting,Educated,1,no,yes,yes,yes,12,11,11,Low,No
+Jeevodaya,Female,16,Mysuru,GT3,Water supply tanker,Educated,1,no,yes,no,yes,9,9,10,,No
+RVPB,Male,16,Mysuru,LE3,House cleaning,Less educated,2,no,no,yes,yes,10,10,10,Low,No
+HHS,Female,15,Mysuru,GT3,Farming,Less educated,1,no,no,yes,yes,13,14,14,Low,No
+VVHPS,Female,15,Mysuru,GT3,Self Employee,Less educated,1,no,no,yes,yes,8,9,9,Medium,No
+PragnaGurukula,Male,15,Mysuru,GT3,Construction worker,Educated,4,yes,yes,yes,yes,9,11,11,Medium,No
+PVEMS,Female,15,Mysuru,GT3,contractor,Less educated,2,no,no,no,yes,9,8,9,High,No
+Presentation,Male,16,Mysuru,GT3, Truck Driver,Educated,3,no,yes,yes,yes,15,13,13,,No
+De paul,Male,16,Mysuru,LE3,Agriculture Worker,Educated,1,no,yes,yes,yes,12,11,11,Low,No
+St Arnalds,Female,15,Mysuru,GT3,Carpenter,Educated,3,no,yes,yes,yes,13,13,13,Medium,No
+st marry's,Female,16,Mysuru,LE3,Provision Business,Less educated,1,no,no,yes,yes,10,11,11,Medium,No
+Govt school ,Male,17,Mysuru,GT3,Hotel Business,Educated,1,no,yes,yes,yes,9,7,6,Medium,No
+Carmel,Female,15,Mysuru,GT3,Tailor,Educated,2,no,yes,yes,yes,12,12,12,,No
+SVCS,Female,15,Mysuru,LE3,Fish Harvesting,Educated,1,no,yes,yes,no,11,10,10,Low,No
+Jeevodaya,Female,15,Mysuru,GT3,Water supply tanker,Educated,2,no,yes,yes,yes,11,11,11,,No
+RVPB,Female,15,Mysuru,GT3,House cleaning,Educated,2,no,yes,no,yes,13,12,13,Low,No
+HHS,Female,15,Mysuru,GT3,Farming,Less educated,2,no,no,no,yes,11,11,11,Low,No
+VVHPS,Male,16,Mysuru,GT3,Self Employee,Educated,1,no,yes,yes,no,9,9,8,Medium,No
+PragnaGurukula,Male,15,Mysuru,LE3,Construction worker,Less educated,1,no,no,yes,yes,12,11,11,Medium,No
+PVEMS,Male,18,Hassan,LE3,contractor,Less educated,1,no,no,yes,no,11,9,0,High,No
+Presentation,Male,16,Hassan,LE3, Truck Driver,Less educated,1,no,no,yes,yes,9,10,10,,No
+De paul,Female,15,Hassan,GT3,Agriculture Worker,Educated,3,no,yes,yes,yes,13,13,13,Low,No
+St Arnalds,Male,19,Hassan,GT3,Carpenter,Educated,1,no,yes,yes,no,11,9,11,Medium,No
+st marry's,Female,17,Hassan,GT3,Provision Business,Educated,1,yes,yes,yes,yes,13,13,13,Medium,No
+Govt school ,Male,15,Hassan,GT3,Hotel Business,Less educated,2,yes,no,yes,yes,7,8,8,Medium,No
+Carmel,Male,17,Hassan,LE3,Tailor,Less educated,1,no,no,yes,yes,9,8,10,,No
+SVCS,Female,18,Hassan,GT3,Farming,Educated,1,no,yes,no,yes,11,10,11,Low,No
+Jeevodaya,Male,16,Hassan,GT3,Self Employee,Less educated,1,no,no,no,yes,12,10,11,Medium,No
+RVPB,Male,16,Hassan,GT3,Construction worker,Educated,2,no,yes,yes,yes,10,10,1,Medium,No
+HHS,Male,16,Hassan,LE3,contractor,Less educated,1,no,no,no,yes,9,8,10,High,No
+VVHPS,Male,17,Hassan,LE3, Truck Driver,Less educated,1,no,no,yes,no,8,8,9,,No
+PragnaGurukula,Male,17,Hassan,GT3,Agriculture Worker,Educated,2,yes,yes,yes,yes,7,6,8,Low,No
+Carmel,Male,15,Hassan,LE3,Carpenter,Less educated,1,no,no,yes,yes,8,9,10,Medium,No
+SVCS,Male,16,Hassan,GT3,Provision Business,Less educated,1,no,no,yes,no,9,8,8,Medium,No
+Jeevodaya,Male,17,Hassan,LE3,Hotel Business,Less educated,2,no,no,yes,no,8,8,8,Medium,No
+RVPB,Male,17,Hassan,GT3,Tailor,Educated,1,no,yes,no,no,8,7,8,,No
+HHS,Male,16,Hassan,GT3,Fish Harvesting,Less educated,2,no,no,yes,no,9,10,11,Low,No
+VVHPS,Female,16,Hassan,GT3,Water supply tanker,Less educated,2,no,no,yes,yes,17,17,18,,No
+PragnaGurukula,Female,16,Hassan,GT3,House cleaning,Educated,2,no,yes,no,yes,12,12,13,Low,No
+PVEMS,Female,16,Hassan,GT3,Farming,Educated,2,no,yes,yes,yes,16,16,17,Low,No
+Presentation,M,16,Hassan,GT3,Self Employee,Educated,1,no,yes,no,yes,9,9,10,Medium,No
+De paul,Male,16,Hassan,GT3,Construction worker,Educated,2,no,yes,yes,yes,16,17,18,Medium,No
+St Arnalds,Male,17,Hassan,LE3,contractor,Educated,2,no,yes,yes,yes,11,9,10,High,No
+st marry's,Female,16,Hassan,GT3, Truck Driver,Less educated,2,no,no,no,yes,14,13,13,,No
+Presentation,Female,16,Hassan,LE3,Agriculture Worker,Educated,2,no,yes,yes,yes,14,14,15,Low,yes
+De paul,Male,17,Hassan,LE3,Carpenter,Less educated,2,no,no,yes,yes,10,11,11,Medium,yes
+St Arnalds,Female,16,Hassan,GT3,Provision Business,Less educated,2,no,no,no,yes,13,12,14,Medium,No
+st marry's,Female,17,Hassan,GT3,Hotel Business,Less educated,2,no,no,no,yes,11,9,10,Medium,No
+Govt school ,Female,16,Hassan,GT3,Tailor,Educated,1,no,yes,yes,yes,10,9,11,,No
+Carmel,Female,17,Hassan,GT3,Fish Harvesting,Educated,2,no,yes,yes,yes,11,11,13,Low,No
+Presentation,Female,16,Hassan,GT3,Water supply tanker,Educated,2,no,yes,yes,yes,11,10,11,,No
+De paul,Female,16,Hassan,GT3,House cleaning,Less educated,2,no,no,yes,yes,11,12,13,Low,No
+St Arnalds,Female,17,Hassan,GT3,Farming,Educated,2,no,yes,yes,yes,17,18,17,Low,No
+st marry's,Female,17,Hassan,LE3,Self Employee,Educated,2,no,yes,yes,yes,14,13,14,Medium,No
+Govt school ,Female,16,Bengaluru,GT3,Construction worker,Educated,2,no,yes,yes,yes,14,15,16,Medium,No
+Carmel,Female,17,Bengaluru,GT3,Farming,Educated,2,no,yes,yes,yes,11,13,14,Low,No
+Presentation,Female,16,Bengaluru,GT3,Self Employee,Educated,1,no,yes,yes,yes,10,9,11,Medium,No
+De paul,Female,16,Bengaluru,LE3,Construction worker,Less educated,2,no,no,yes,yes,13,14,16,Medium,No
+St Arnalds,Female,17,Bengaluru,GT3,contractor,Educated,2,no,yes,no,yes,12,13,14,High,yes
+st marry's,Male,17,Bengaluru,GT3, Truck Driver,Less educated,2,no,no,yes,yes,9,9,10,,yes
+Govt school ,Female,16,Bengaluru,GT3,Agriculture Worker,Less educated,2,no,no,yes,yes,12,12,13,Low,yes
+Carmel,Female,17,Bengaluru,GT3,Carpenter,Less educated,2,no,no,yes,yes,12,11,12,Medium,No
+Presentation,Male,17,Bengaluru,GT3,Provision Business,Less educated,2,no,no,no,yes,10,11,12,Medium,No
+De paul,Male,16,Bengaluru,GT3,Provision Business,Educated,1,no,yes,yes,yes,11,10,10,Medium,yes
+GHP,Male,16,Bengaluru,GT3,Provision Business,Less educated,1,no,no,yes,yes,13,12,12,Medium,yes
+GHP,Female,17,Bengaluru,LE3,Provision Business,Less educated,2,no,no,yes,yes,14,15,16,Medium,yes
+GHP,Male,17,Bengaluru,GT3,Provision Business,Less educated,1,no,no,yes,yes,13,13,14,Medium,yes
+GHP,Male,16,Bengaluru,LE3,Provision Business,Educated,1,no,yes,yes,yes,10,11,12,Medium,No
+GHP,Female,17,Bengaluru,GT3,Provision Business,Educated,1,no,yes,yes,yes,14,15,16,Medium,yes
+GHP,Female,16,Bengaluru,LE3,Provision Business,Educated,2,no,yes,yes,yes,11,10,11,Medium,yes
+GHP,Female,16,Bengaluru,GT3,House cleaning,Educated,2,no,yes,yes,yes,14,14,15,Low,yes
+GHP,Female,16,Bengaluru,GT3,House cleaning,Educated,2,yes,yes,yes,yes,11,12,12,Low,yes
+GHP,Female,17,Bengaluru,GT3,House cleaning,Educated,2,no,yes,no,yes,14,15,15,Low,yes
+GHP,Female,17,Bengaluru,GT3,House cleaning,Educated,1,no,yes,yes,yes,13,13,13,Low,yes
+GHP,Female,16,Bengaluru,GT3,House cleaning,Educated,4,no,yes,no,yes,13,13,13,Low,yes
+GHP,Female,17,Bengaluru,GT3,House cleaning,Educated,3,no,yes,yes,yes,8,9,8,Low,yes
+GHP,Female,16,Bengaluru,GT3,House cleaning,Educated,2,no,yes,yes,yes,11,11,12,Low,yes
+GHP,Female,16,Bengaluru,GT3,House cleaning,Less educated,2,no,no,yes,yes,14,15,15,Low,yes
+GHP,Female,16,Bengaluru,GT3,House cleaning,Educated,1,no,yes,yes,yes,12,13,13,Low,yes
+GHP,Female,17,Bengaluru,GT3,Farming,Educated,3,no,yes,yes,yes,11,12,12,Low,yes
+GHP,Female,19,Bengaluru,GT3,Farming,Educated,4,no,yes,yes,yes,12,12,12,Low,yes
+GHP,Male,17,Bengaluru,LE3,Farming,Educated,2,no,yes,yes,yes,13,12,12,Low,No
+GHP,Female,16,Bengaluru,GT3,Farming,Educated,2,yes,yes,yes,yes,13,13,13,Low,No
+GHP,Male,18,Bengaluru,GT3,Farming,Educated,2,no,yes,yes,yes,12,11,11,Low,No
+GHP,Female,17,Bengaluru,LE3,Farming,Educated,1,no,yes,yes,yes,12,11,11,Low,No
+GHP,Female,17,Bengaluru,LE3,Farming,Less educated,2,no,no,yes,yes,14,16,15,Low,No
+GHP,Female,17,Bengaluru,GT3,Farming,Less educated,2,no,no,yes,yes,11,9,10,Low,yes
+GHP,Male,18,Bengaluru,LE3,Farming,Educated,2,no,yes,yes,yes,10,10,10,Low,yes
+GHP,Female,17,Bengaluru,GT3,Farming,Educated,1,no,yes,yes,yes,12,13,13,Low,yes
+GHP,Female,17,Bengaluru,GT3,Farming,Educated,3,no,yes,yes,yes,12,12,13,Low,yes
+GHP,Female,17,Bengaluru,GT3,Farming,Educated,2,no,yes,yes,yes,11,10,11,Low,yes
+GHP,Female,17,Bengaluru,GT3,Farming,Educated,3,no,yes,yes,yes,12,12,12,Low,yes
+GHP,Female,16,Bengaluru,GT3,Farming,Less educated,2,yes,no,yes,yes,13,13,14,Low,yes
+GHP,Male,18,Bengaluru,GT3,Farming,Educated,2,no,yes,yes,yes,10,9,10,Low,yes
+GHP,Female,16,Bengaluru,GT3,Farming,Educated,3,no,yes,no,yes,15,16,16,Low,yes
+GHP,Female,18,Bengaluru,GT3,Farming,Less educated,2,no,no,yes,yes,8,8,8,Low,yes
+GHP,Female,17,Bengaluru,GT3,Construction worker,Less educated,2,no,no,no,yes,17,18,17,Medium,yes
+GHP,Male,17,Bengaluru,LE3,Construction worker,Educated,2,no,yes,no,yes,10,11,11,Medium,yes
+GHP,Male,18,Bengaluru,LE3,Construction worker,Educated,2,yes,yes,yes,yes,9,10,11,Medium,yes
+GHP,Female,17,Bengaluru,GT3,Construction worker,Less educated,3,no,no,yes,yes,15,15,16,Medium,yes
+GHP,Female,17,Bengaluru,LE3,Construction worker,Less educated,2,no,no,yes,yes,14,12,12,Medium,yes
+GHP,Male,17,Bengaluru,GT3,Construction worker,Educated,2,no,yes,yes,yes,12,13,13,Medium,yes
+GHP,Male,17,Bengaluru,GT3,Construction worker,Educated,2,yes,yes,yes,yes,13,13,13,Medium,yes
+GHP,Male,16,Bengaluru,GT3,Construction worker,Educated,2,no,yes,yes,yes,13,13,14,Medium,yes
+GHP,Male,16,Bengaluru,LE3,Construction worker,Educated,2,no,yes,yes,yes,9,9,9,Medium,yes
+GHP,Male,16,Bengaluru,GT3,Construction worker,Less educated,3,no,no,yes,yes,12,12,12,Medium,yes
+GHP,Male,17,Bengaluru,LE3,Construction worker,Less educated,2,no,no,no,yes,16,16,16,Medium,yes
+GHP,Female,16,Bengaluru,GT3,Construction worker,Less educated,1,no,no,yes,yes,9,10,10,Medium,yes
+GHP,Female,16,Tumakur,GT3,Construction worker,Less educated,2,no,no,yes,yes,14,13,13,Medium,yes
+GHP,Female,18,Tumakur,LE3,Construction worker,Educated,2,no,yes,yes,yes,10,10,10,Medium,yes
+GHP,Female,18,Tumakur,LE3,Construction worker,Educated,2,no,yes,no,yes,9,8,10,Medium,yes
+GHP,Female,18,Tumakur,GT3,Construction worker,Less educated,1,no,no,yes,no,8,7,7,Medium,yes
+GHP,Male,18,Tumakur,GT3,Construction worker,Educated,1,no,yes,no,no,7,8,8,Medium,yes
+GHP,Male,17,Tumakur,GT3,Construction worker,Educated,1,no,yes,no,yes,10,8,9,Medium,yes
+GHP,Female,17,Tumakur,GT3,Construction worker,Less educated,2,no,no,yes,yes,14,14,15,Medium,yes
+GHP,Female,17,Tumakur,LE3,Construction worker,Educated,3,no,yes,yes,yes,11,10,10,Medium,yes
+GHP,Female,16,Tumakur,GT3,Construction worker,Less educated,1,no,no,yes,no,12,11,11,Medium,yes
+GHP,Female,17,Tumakur,GT3,Construction worker,Less educated,2,no,no,yes,yes,13,13,13,Medium,yes
+GHP,Female,17,Tumakur,LE3,Construction worker,Educated,1,no,yes,yes,yes,9,9,8,Medium,yes
+GHP,Male,18,Tumakur,GT3,Construction worker,Less educated,2,no,no,yes,no,8,7,8,Medium,yes
+GHP,Female,17,Tumakur,LE3,Construction worker,Educated,1,no,yes,no,no,11,9,10,Medium,No
+GHP,Female,17,Tumakur,LE3,Construction worker,Less educated,3,no,no,yes,yes,15,14,15,Medium,No
+GHP,Female,17,Tumakur,LE3,Farming,Educated,2,no,yes,yes,yes,15,14,14,Low,yes
+GHP,Female,17,Tumakur,LE3,Self Employee,Less educated,2,no,no,yes,yes,15,15,15,Medium,yes
+GHP,Female,17,Tumakur,LE3,Farming,Educated,2,no,yes,yes,yes,12,12,12,Low,yes
+GHP,Female,16,Tumakur,LE3,Self Employee,Less educated,1,no,no,no,yes,14,14,15,Medium,yes
+GHP,Female,16,Tumakur,GT3,Farming,Less educated,1,no,no,yes,yes,14,15,15,Low,yes
+GHP,Female,17,Tumakur,GT3,Self Employee,Educated,2,no,yes,yes,yes,11,11,12,Medium,yes
+GHP,Female,17,Tumakur,GT3,Farming,Less educated,3,no,no,no,yes,13,14,15,Low,yes
+GHP,Female,17,Tumakur,GT3,Self Employee,Educated,3,no,yes,yes,yes,11,11,11,Medium,yes
+GHP,Female,17,Tumakur,GT3,Farming,Less educated,2,yes,no,no,yes,10,9,10,Low,yes
+GHP,Female,18,Kolar,GT3,Self Employee,Educated,3,no,yes,no,yes,12,10,11,Medium,yes
+GHP,Female,16,Kolar,GT3,Farming,Less educated,1,no,no,yes,yes,15,16,16,Low,yes
+GHP,Female,17,Kolar,GT3,Self Employee,Educated,2,no,yes,yes,yes,11,10,11,Medium,yes
+GHP,Female,17,Kolar,GT3,Farming,Less educated,1,no,no,yes,yes,9,12,13,Low,yes
+GHP,Female,22,Kolar,GT3,Self Employee,Less educated,1,no,no,no,no,7,8,5,Medium,yes
+GHP,Female,18,Kolar,LE3,Farming,Educated,2,no,yes,yes,yes,10,9,10,Low,yes
+GHP,Female,16,Kolar,GT3,Self Employee,Less educated,1,no,no,no,yes,11,12,11,Medium,yes
+GHP,Female,18,Kolar,GT3,Farming,Less educated,1,no,no,yes,no,7,8,7,Low,yes
+GHP,Female,16,Kolar,GT3,Self Employee,Educated,2,yes,yes,no,yes,9,11,10,Medium,yes
+GHP,Female,18,Kolar,GT3,Farming,Less educated,1,no,no,no,no,7,8,6,Low,yes
+GHP,Female,16,Kolar,GT3,Self Employee,Less educated,1,no,no,no,yes,14,13,12,Medium,yes
+GHP,Female,17,Kolar,GT3,Farming,Less educated,1,no,no,no,yes,12,12,13,Low,yes
+GHP,Female,17,Kolar,LE3,Self Employee,Educated,1,no,yes,yes,yes,9,10,10,Medium,yes
+GHP,Female,18,Kolar,LE3,Farming,Educated,2,no,yes,no,yes,12,12,13,Low,yes
+GHP,Female,17,Kolar,LE3,Self Employee,Educated,4,no,yes,yes,yes,14,15,17,Medium,yes
+GHP,Female,19,Kolar,GT3,Farming,Educated,2,no,yes,yes,yes,10,10,11,Low,yes
+GHP,Female,18,Kolar,LE3,Self Employee,Less educated,2,no,no,no,no,11,10,11,Medium,yes
+GHP,Female,17,Kolar,GT3,Farming,Educated,3,no,yes,yes,yes,11,12,14,Low,yes
+GHP,Female,18,Kolar,LE3,Self Employee,Educated,3,no,yes,no,yes,11,12,14,Medium,yes
+GHP,Female,18,Kolar,GT3,Farming,Less educated,2,yes,no,yes,yes,11,11,13,Low,yes
+GHP,Female,19,Kolar,LE3,Self Employee,Educated,2,no,yes,yes,yes,11,13,14,Medium,yes
+GHP,Female,18,Kolar,GT3,Farming,Less educated,2,no,no,yes,yes,16,16,16,Low,yes
+GHP,Female,17,Kolar,GT3,Self Employee,Less educated,1,no,no,no,no,9,10,10,Medium,yes
+GHP,Female,17,Kolar,LE3,Farming,Less educated,4,no,no,yes,yes,10,11,12,Low,yes
+GHP,Female,20,Kolar,GT3,Fish Harvesting,Educated,2,no,yes,yes,no,10,12,12,Low,No
+GHP,Female,18,Hubbali,GT3,Fish Harvesting,Educated,2,no,yes,yes,yes,15,15,15,Low,No
+GHP,Male,18,Hubbali,GT3,Fish Harvesting,Educated,2,no,yes,no,yes,10,10,11,Low,No
+GHP,Male,18,Hubbali,GT3,House cleaning,Less educated,3,no,no,no,yes,10,11,12,Low,yes
+GHP,Female,17,Hubbali,GT3,House cleaning,Less educated,3,no,no,no,yes,15,12,13,Low,yes
+GHP,Female,18,Hubbali,GT3,House cleaning,Educated,3,no,yes,yes,yes,11,12,13,Low,yes
+GHP,Male,17,Hubbali,GT3,House cleaning,Less educated,1,no,no,yes,no,8,8,9,Low,yes
+GHP,Male,18,Hubbali,LE3,House cleaning,Educated,2,no,yes,yes,yes,15,16,16,Low,yes
+GHP,Male,17,Hubbali,GT3,House cleaning,Less educated,2,no,no,yes,yes,11,11,14,Low,yes
+GHP,Female,18,Hubbali,GT3,House cleaning,Less educated,2,no,no,yes,yes,10,11,12,Low,yes
+GHP,Male,18,Hubbali,GT3,House cleaning,Educated,2,no,yes,yes,yes,10,12,14,Low,yes
+GHP,Female,18,Hubbali,GT3,House cleaning,Educated,2,no,yes,yes,no,8,9,10,Low,No
+GHP,Female,19,Hubbali,GT3,House cleaning,Educated,2,no,yes,yes,yes,11,12,12,Low,No
+GHP,Female,18,Hubbali,GT3,House cleaning,Educated,4,no,yes,yes,yes,16,16,16,Low,No
+GHP,Female,18,Hubbali,LE3,House cleaning,Educated,2,no,yes,no,yes,13,13,13,Low,No
+GHP,Male,17,Hubbali,GT3,House cleaning,Educated,2,no,yes,no,yes,16,17,18,Low,No
+GHP,Female,18,Hubbali,GT3,House cleaning,Educated,2,no,yes,yes,yes,14,14,15,Low,No
+GHP,Female,17,Hubbali,GT3,House cleaning,Educated,2,no,yes,yes,yes,15,16,16,Low,No
+GHP,Female,17,Hubbali,LE3,House cleaning,Educated,2,yes,yes,yes,yes,12,12,12,Low,No
+GHP,Female,18,Hubbali,GT3,House cleaning,Less educated,2,no,no,no,no,12,9,10,Low,No
+GHP,Male,18,Hubbali,GT3,House cleaning,Less educated,1,no,no,yes,yes,11,12,12,Low,yes
+GHP,Female,18,Hubbali,GT3,House cleaning,Educated,2,yes,yes,yes,yes,14,12,13,Low,yes
+GHP,Female,17,Hubbali,GT3,House cleaning,Educated,3,no,yes,yes,yes,13,15,15,Low,yes
+GHP,Female,19,Hubbali,GT3,House cleaning,Educated,2,yes,yes,yes,no,9,8,10,Low,yes
+GHP,Male,18,Hubbali,LE3,House cleaning,Less educated,1,no,no,yes,yes,10,10,10,Low,yes
+GHP,Male,18,Hubbali,GT3,House cleaning,Less educated,1,no,no,no,no,10,10,11,Low,yes
+GHP,Male,17,Hubbali,LE3,House cleaning,Less educated,1,no,no,yes,yes,11,11,10,Low,yes
+GHP,Male,17,Hubbali,LE3,House cleaning,Less educated,1,no,no,yes,yes,13,13,13,Low,yes
+GHP,Female,18,Hubbali,LE3,House cleaning,Educated,4,no,yes,yes,yes,17,17,18,Low,yes
+GHP,Female,18,Hubbali,GT3,House cleaning,Less educated,2,yes,no,yes,yes,12,13,13,Low,yes
+GHP,Female,17,Hubbali,GT3,House cleaning,Educated,2,no,yes,no,yes,12,12,14,Low,yes
+GHP,Female,18,Hubbali,GT3,House cleaning,Less educated,2,no,no,yes,yes,12,13,14,Low,yes
+GHP,Male,17,Hubbali,GT3,House cleaning,Less educated,2,no,no,no,yes,12,12,12,Low,yes
+GHP,Female,18,Hubbali,GT3,House cleaning,Educated,3,no,yes,yes,yes,18,18,18,Low,yes
+GHP,Female,17,Hubbali,GT3,Tailor,Educated,3,no,yes,yes,yes,13,13,14,,yes
+GHP,Male,18,Hubbali,GT3,Fish Harvesting,Less educated,3,no,no,yes,yes,14,15,15,Low,yes
+GHP,Male,18,Hubbali,LE3,Water supply tanker,Educated,2,no,yes,yes,yes,17,17,17,,yes
+GHP,Male,18,Hubbali,GT3,House cleaning,Educated,2,no,yes,yes,yes,15,16,16,Low,yes
+GHP,Female,17,Hubbali,GT3,Farming,Educated,3,no,yes,yes,yes,17,18,18,Low,yes
+GHP,Female,17,Hubbali,LE3,Self Employee,Educated,4,no,yes,yes,yes,18,19,19,Medium,yes
+GHP,Female,18,Hubbali,LE3,Construction worker,Educated,3,no,yes,yes,yes,14,15,15,Medium,yes
+GHP,Male,17,Hubbali,GT3,contractor,Educated,1,no,yes,yes,yes,14,15,15,High,yes
+GHP,Female,19,Hubbali,GT3, Truck Driver,Educated,2,no,yes,yes,yes,14,13,13,,yes
+GHP,Female,18,Hubbali,LE3,Farming,Educated,2,no,yes,yes,yes,13,14,14,Low,yes
+GHP,Female,18,Hubbali,GT3,Self Employee,Educated,4,no,yes,yes,yes,16,17,17,Medium,yes
+GHP,Male,18,Hubbali,LE3,Construction worker,Educated,1,no,yes,yes,yes,18,18,17,Medium,yes
+GHP,Female,18,Hubbali,LE3,contractor,Educated,2,no,yes,yes,yes,14,15,15,High,yes
+GHP,Male,17,Hubbali,LE3, Truck Driver,Less educated,1,no,no,yes,yes,12,13,13,,yes
+GHP,Female,17,Hubbali,GT3,Agriculture Worker,Educated,3,no,yes,yes,yes,7,7,8,Low,yes
+GHP,Female,17,Hubbali,GT3,Tailor,Educated,3,no,yes,yes,yes,16,16,16,,yes
+GHP,Female,17,Hubbali,GT3,Fish Harvesting,Educated,4,no,yes,no,yes,18,18,18,Low,yes
+GHP,Male,19,Hubbali,LE3,Water supply tanker,Less educated,3,no,no,yes,yes,9,10,11,,yes
+GHP,Male,20,Hubbali,GT3,House cleaning,Less educated,1,no,no,yes,yes,14,15,15,Low,yes
+GHP,Male,19,Hubbali,GT3,Farming,Less educated,2,no,no,yes,yes,10,10,11,Low,yes
+GHP,Female,18,Hubbali,GT3,Self Employee,Educated,2,yes,yes,no,yes,10,10,11,Medium,yes
+GHP,Female,18,Hubbali,GT3,Construction worker,Educated,2,no,yes,yes,yes,12,12,15,Medium,yes
+GHP,Female,17,Hubbali,GT3,contractor,Less educated,2,no,no,yes,yes,11,12,14,High,yes
+GHP,Female,17,Hubbali,GT3, Truck Driver,Less educated,1,no,no,yes,yes,15,16,17,,yes
+GHP,Female,18,Hubbali,GT3,Farming,Educated,3,no,yes,yes,yes,14,15,17,Low,yes
+GHP,Female,18,Hubbali,LE3,Self Employee,Educated,1,no,yes,yes,yes,12,12,15,Medium,yes
+GHP,Female,17,Hubbali,GT3,Construction worker,Educated,3,no,yes,no,yes,15,15,17,Medium,yes
+GHP,Female,18,Hubbali,GT3,contractor,Educated,2,no,yes,yes,yes,11,12,14,High,yes
+GHP,Male,19,Hubbali,GT3, Truck Driver,Educated,2,no,yes,yes,yes,11,10,10,,yes
+GHP,Female,18,Hubbali,GT3,Agriculture Worker,Educated,2,no,yes,yes,yes,12,11,13,Low,yes
+GHP,Female,18,Hubbali,GT3,Tailor,Educated,1,no,yes,yes,yes,11,12,14,,yes
+GHP,Female,17,Hubbali,GT3,Fish Harvesting,Less educated,1,no,no,yes,yes,14,15,17,Low,yes
+GHP,Female,17,Hubbali,GT3,Water supply tanker,Educated,2,no,yes,yes,yes,15,14,17,,yes
+GHP,Female,17,Hubbali,LE3,House cleaning,Educated,2,yes,yes,yes,yes,12,12,13,Low,yes
+GHP,Female,17,Hubbali,LE3,Farming,Less educated,2,no,no,yes,yes,11,12,14,Low,yes
+GHP,Male,18,Hubbali,LE3,Self Employee,Educated,1,no,yes,yes,yes,8,9,11,Medium,yes
+GHP,F,19,Hubbali,GT3,Construction worker,Less educated,3,no,no,yes,no,10,10,11,Medium,yes
+GHP,F,19,Hubbali,LE3,contractor,Educated,2,no,yes,no,yes,8,8,9,High,yes
+GHP,F,18,Hubbali,GT3,Tailor,Educated,1,no,yes,yes,yes,10,10,10,,yes
+GHP,F,17,Hubbali,GT3,Fish Harvesting,Educated,2,no,yes,yes,yes,14,13,13,Low,yes
+GHP,F,17,Hubbali,LE3,Water supply tanker,Educated,3,no,yes,yes,yes,11,11,10,,yes
+GHP,F,17,Hubbali,GT3,House cleaning,Educated,3,no,yes,no,yes,17,18,17,Low,yes
+GHP,F,17,Hubbali,LE3,Farming,Less educated,3,no,no,yes,yes,14,14,15,Low,yes
+GHP,F,18,Hubbali,GT3,Self Employee,Less educated,3,no,no,yes,yes,14,14,14,Medium,yes
+GHP,Male,18,Hubbali,GT3,Construction worker,Less educated,3,no,no,yes,yes,13,14,13,Medium,yes
+GHP,Male,17,Hubbali,GT3,contractor,Less educated,1,no,no,no,yes,17,18,17,High,yes
+GHP,Male,17,Hubbali,GT3, Truck Driver,Educated,1,no,yes,yes,yes,11,10,10,,yes
+GHP,Female,17,Hubbali,GT3,Farming,Educated,3,no,yes,yes,yes,13,12,13,Low,yes
+GHP,Female,17,Hubbali,GT3,Self Employee,Educated,3,no,yes,no,yes,15,14,15,Medium,yes
+GHP,Female,17,Hubbali,GT3,Construction worker,Educated,1,no,yes,yes,yes,11,12,11,Medium,yes
+GHP,Male,18,Hubbali,LE3,contractor,Educated,4,no,yes,yes,yes,11,11,12,High,yes
+GHP,Male,19,Hubbali,GT3, Truck Driver,Educated,1,no,yes,no,yes,11,10,10,,yes
+GHP,Female,18,Hubbali,GT3,Agriculture Worker,Less educated,2,no,no,yes,yes,10,9,10,Low,yes
+GHP,Female,17,Hubbali,GT3,Tailor,Educated,3,no,yes,yes,yes,15,15,15,,yes
+GHP,Male,18,Hubbali,GT3,Fish Harvesting,Less educated,1,no,no,no,yes,15,14,15,Low,yes
+GHP,Female,18,Hubbali,GT3,Water supply tanker,Less educated,2,no,no,yes,yes,10,11,12,,yes
+GHP,Female,18,Hubbali,LE3,House cleaning,Less educated,2,no,no,no,yes,10,9,12,Low,yes
+GHP,Female,18,Hubbali,GT3,House cleaning,Less educated,4,no,no,yes,yes,14,13,14,Low,yes
+GHP,Female,17,Hubbali,GT3,House cleaning,Less educated,3,no,no,yes,yes,11,13,14,Low,yes
+GHP,Female,17,Hubbali,GT3,House cleaning,Educated,2,no,yes,yes,yes,12,13,15,Low,yes
+GHP,Female,18,Hubbali,LE3,House cleaning,Educated,4,no,yes,yes,yes,14,14,15,Low,yes
+GHP,Female,17,Hubbali,GT3,House cleaning,Educated,2,no,yes,yes,yes,14,14,16,Low,yes
+GHP,Male,18,Hubbali,GT3,House cleaning,Educated,2,no,yes,yes,yes,12,12,13,Low,yes
+GHP,Male,18,Hubbali,LE3,House cleaning,Less educated,2,no,no,yes,yes,16,16,17,Low,yes
+GHP,Female,17,Hubbali,GT3,House cleaning,Educated,2,no,yes,yes,yes,10,12,14,Low,yes
+GHP,Female,18,Hubbali,GT3,House cleaning,Educated,3,no,yes,yes,yes,11,12,14,Low,yes
+GHP,Female,18,Hubbali,GT3,House cleaning,Less educated,3,no,no,yes,yes,14,16,17,Low,yes
+GHP,Male,18,Hubbali,GT3,House cleaning,Less educated,3,no,no,yes,yes,15,14,17,Low,yes
+GHP,Male,18,Hubbali,GT3,House cleaning,Educated,3,no,yes,yes,yes,14,13,14,Low,yes
+GHP,Female,17,Hubbali,GT3,House cleaning,Educated,3,no,yes,yes,yes,11,12,13,Low,yes
+GHP,Female,17,Hubbali,GT3,House cleaning,Educated,2,no,yes,yes,yes,12,15,15,Low,yes
+GHP,Female,17,Hubbali,GT3,House cleaning,Educated,2,no,yes,yes,yes,12,16,16,Low,yes
+GHP,Female,19,Hubbali,LE3,House cleaning,Less educated,1,no,no,yes,no,10,11,11,Low,yes
+GHP,Female,17,Hubbali,GT3,House cleaning,Educated,1,no,yes,yes,yes,10,13,13,Low,yes
+GHP,Female,21,Hubbali,LE3,House cleaning,Less educated,3,no,no,yes,yes,9,12,12,Low,yes
+GHP,Male,18,Hubbali,LE3,House cleaning,Educated,2,no,yes,no,no,9,11,12,Low,yes
+GHP,Male,18,Hubbali,LE3,House cleaning,Less educated,2,no,no,yes,yes,13,14,15,Low,yes
+GHP,Female,17,Hubbali,GT3,House cleaning,Educated,2,no,yes,yes,yes,13,17,17,Low,yes
+GHP,Male,17,Hubbali,LE3,Water supply tanker,Educated,3,no,yes,yes,yes,12,15,15,,yes
+GHP,Female,18,Hubbali,LE3,House cleaning,Educated,2,no,yes,yes,yes,14,17,17,Low,yes
+GHP,Male,21,Hubbali,LE3,Farming,Educated,2,no,yes,yes,no,9,10,10,Low,yes
+GHP,Female,20,Hubbali,GT3,Self Employee,Less educated,3,no,no,yes,yes,11,15,15,Medium,yes
+GHP,Female,19,Hubbali,GT3,Water supply tanker,Educated,1,no,yes,yes,yes,9,10,11,,yes
+GHP,Male,17,Hubbali,LE3,House cleaning,Educated,2,no,yes,yes,yes,16,18,18,Low,yes
+GHP,Female,18,Hubbali,GT3,Farming,Educated,3,no,yes,yes,yes,14,17,17,Low,yes
+GHP,Male,18,Hubbali,GT3,Self Employee,Less educated,1,no,no,yes,yes,13,14,14,Medium,yes
+GHP,Male,19,Hubbali,GT3,Water supply tanker,Less educated,1,no,no,yes,yes,7,11,11,,yes
+GHP,Female,18,Hubbali,LE3,House cleaning,Educated,2,no,yes,yes,yes,14,17,17,Low,yes
+GHP,Female,20,Hubbali,GT3,Farming,Less educated,1,yes,no,yes,yes,8,10,10,Low,yes
+GHP,Female,18,Hubbali,GT3,Self Employee,Educated,2,no,yes,no,yes,10,13,13,Medium,yes
+GHP,Female,16,Hubbali,GT3,Water supply tanker,Educated,1,no,yes,yes,no,10,11,11,,yes
+GHP,Female,16,Hubbali,GT3,House cleaning,Educated,2,no,yes,yes,yes,12,12,12,Low,yes
+GHP,Female,15,Hubbali,GT3,Farming,Educated,1,no,yes,yes,yes,10,10,10,Low,yes
+GHP,Female,15,Hubbali,GT3,Self Employee,Educated,1,no,yes,yes,yes,10,10,11,Medium,yes
+GHP,Female,16,Hubbali,GT3,Water supply tanker,Less educated,2,no,no,yes,yes,16,17,17,,yes
+GHP,Female,15,Hubbali,LE3,House cleaning,Less educated,1,no,no,yes,no,6,8,9,Low,yes
+GHP,Male,16,Hubbali,LE3,Farming,Educated,2,no,yes,yes,yes,10,11,11,Low,yes
+GHP,Male,16,Hubbali,GT3,Self Employee,Less educated,3,yes,no,yes,yes,10,11,11,Medium,yes
+GHP,Female,17,Hubbali,GT3,Water supply tanker,Less educated,2,no,no,yes,yes,10,10,10,,yes
+GHP,Female,17,Hubbali,GT3,House cleaning,Educated,1,no,yes,no,no,6,6,7,Low,No
+GHP,Female,15,Hubbali,GT3,Farming,Less educated,1,no,no,yes,yes,13,14,14,Low,No
+GHP,Female,16,Hubbali,LE3,Self Employee,Less educated,4,no,no,no,no,10,9,11,Medium,No
+GHP,Female,15,Hubbali,LE3,Water supply tanker,Educated,2,no,yes,yes,yes,10,10,10,,No
+GHP,Female,15,Hubbali,LE3,House cleaning,Educated,1,no,yes,yes,yes,6,7,8,Low,No
+GHP,Female,16,Hubbali,GT3,Farming,Educated,1,no,yes,yes,yes,12,11,12,Low,No
+GHP,Female,17,Hubbali,GT3,Self Employee,Educated,1,no,yes,yes,yes,10,11,12,Medium,yes
+GHP,Female,15,Hubbali,GT3,Water supply tanker,Less educated,1,no,no,no,yes,14,16,16,,yes
+GHP,Male,16,Hubbali,GT3,House cleaning,Educated,2,no,yes,yes,yes,7,0,0,Low,No
+GHP,Male,17,Hubbali,GT3,Farming,Less educated,2,no,no,no,yes,8,9,9,Low,No
+GHP,Male,15,Hubbali,LE3,Self Employee,Educated,2,no,yes,yes,yes,12,13,14,Medium,No
+GHP,Male,15,Hubbali,LE3,Water supply tanker,Educated,2,no,yes,yes,yes,7,9,8,,No
+GHP,Male,16,Hubbali,GT3,House cleaning,Less educated,2,no,no,no,yes,9,10,11,Low,No
+GHP,Male,15,Hubbali,GT3,Water supply tanker,Educated,2,no,yes,yes,yes,7,9,9,,No
+GHP,Male,15,Hubbali,LE3,House cleaning,Educated,2,no,yes,yes,yes,11,11,11,Low,No
+GHP,Male,17,Hubbali,GT3,Farming,Less educated,1,no,no,yes,no,8,10,9,Low,No
+GHP,female,16,Hubbali,GT3,Self Employee,Less educated,3,no,no,yes,yes,16,16,17,Medium,No
+GHP,female,15,Hubbali,GT3,Water supply tanker,Less educated,1,no,no,yes,yes,11,13,13,,yes
+GHP,female,16,Hubbali,GT3,House cleaning,Educated,2,no,yes,yes,yes,15,15,15,Low,yes
+GHP,Male,16,Hubbali,GT3,Farming,Less educated,2,no,no,yes,yes,10,11,11,Low,yes
+GHP,Female,16,Hubbali,GT3,Self Employee,Educated,2,no,yes,yes,yes,9,10,11,Medium,yes
+GHP,Female,16,Hubbali,GT3,Water supply tanker,Educated,3,no,yes,yes,yes,10,8,8,,yes
+GHP,Female,16,Hubbali,GT3,House cleaning,Educated,3,no,yes,yes,yes,9,8,8,Low,yes
+GHP,Female,15,Hubbali,GT3,Farming,Educated,2,yes,yes,no,yes,9,10,9,Low,yes
+GHP,Female,16,Hubbali,GT3,Self Employee,Educated,2,no,yes,no,yes,13,14,15,Medium,yes
+GHP,Male,17,Hubbali,LE3,Water supply tanker,Educated,1,no,yes,yes,yes,10,11,11,,yes
+GHP,Female,16,Hubbali,GT3,House cleaning,Educated,4,no,yes,no,yes,13,10,13,Low,yes
+GHP,Female,16,Bagalkote,GT3,Farming,Educated,3,yes,yes,yes,yes,10,9,10,Low,yes
+GHP,Female,15,Bagalkote,GT3,Self Employee,Educated,2,no,yes,yes,yes,11,10,11,Medium,yes
+GHP,Female,16,Bagalkote,GT3,Water supply tanker,Less educated,1,no,no,yes,yes,13,12,14,,yes
+GHP,Female,15,Bagalkote,GT3,House cleaning,Educated,2,no,yes,yes,yes,13,14,14,Low,yes
+GHP,Female,15,Bagalkote,LE3,Farming,Educated,3,yes,yes,yes,yes,14,11,12,Low,yes
+GHP,Male,16,Bagalkote,GT3,Self Employee,Less educated,1,no,no,yes,yes,11,11,11,Medium,No
+GHP,Female,18,Bagalkote,GT3,Water supply tanker,Educated,2,no,yes,yes,yes,9,8,8,,No
+GHP,Male,15,Bagalkote,GT3,House cleaning,Educated,1,no,yes,yes,yes,10,9,11,Low,No
+GHP,Female,16,Bagalkote,GT3,Farming,Educated,2,no,yes,yes,yes,14,13,14,Low,No
+GHP,Male,15,Bagalkote,GT3,Self Employee,Less educated,1,no,no,yes,yes,13,12,13,Medium,No
+GHP,Male,16,Bagalkote,GT3,Water supply tanker,Educated,2,no,yes,yes,yes,13,12,13,,No
+GHP,Female,15,Bagalkote,GT3,House cleaning,Educated,2,no,yes,yes,yes,13,12,12,Low,No
+GHP,Female,16,Bagalkote,GT3,contractor,Educated,2,no,yes,no,yes,12,11,12,High,No
+GHP,Female,16,Bagalkote,LE3, Truck Driver,Educated,1,no,yes,yes,yes,14,14,16,,No
+GHP,Male,16,Bagalkote,LE3,Agriculture Worker,Educated,1,no,yes,yes,yes,10,8,10,Low,No
+GHP,Male,15,Bagalkote,LE3,Carpenter,Educated,1,no,yes,yes,yes,10,11,11,Medium,No
+GHP,Female,15,Bagalkote,GT3,Provision Business,Educated,3,no,yes,yes,yes,12,13,14,Medium,No
+GHP,Female,16,Bagalkote,LE3,contractor,Educated,1,no,yes,yes,yes,10,8,8,High,No
+GHP,Male,15,Bagalkote,GT3, Truck Driver,Educated,1,no,yes,no,yes,12,10,11,,No
+GHP,Female,16,Bagalkote,GT3,Agriculture Worker,Educated,2,yes,yes,yes,yes,7,7,8,Low,yes
+GHP,Female,17,Bagalkote,GT3,Carpenter,Educated,1,no,yes,yes,no,9,9,10,Medium,yes
+GHP,Female,19,Bagalkote,GT3,Provision Business,Less educated,1,no,no,yes,no,9,9,10,Medium,yes
+GHP,Female,17,Bagalkote,GT3,contractor,Educated,1,no,yes,yes,no,9,10,11,High,yes
+GHP,Female,15,Bidar,LE3, Truck Driver,Educated,1,no,yes,yes,no,9,10,9,,yes
+GHP,Female,16,Bidar,GT3,Agriculture Worker,Educated,2,no,yes,yes,no,9,10,11,Low,yes
+GHP,Female,16,Bidar,LE3,Carpenter,Educated,1,no,yes,yes,no,7,7,8,Medium,yes
+GHP,Female,17,Bidar,GT3,Provision Business,Educated,2,no,yes,yes,yes,11,10,11,Medium,yes
+GHP,Female,16,Bidar,GT3,contractor,Educated,1,no,yes,no,yes,9,10,10,High,yes
+GHP,Female,18,Bidar,LE3, Truck Driver,Educated,3,no,yes,no,no,7,9,10,,yes
+GHP,Female,19,Bidar,GT3,Agriculture Worker,Less educated,3,no,no,yes,no,7,9,9,Low,yes
+GHP,Male,18,Bidar,GT3,Carpenter,Less educated,1,no,no,yes,no,8,9,10,Medium,No
+GHP,Male,18,Bidar,GT3,Provision Business,Less educated,1,no,no,no,no,9,11,10,Medium,yes
+GHP,Male,19,Bidar,GT3,contractor,Educated,2,no,yes,yes,yes,7,8,9,High,yes
+GHP,Male,16,Bidar,GT3, Truck Driver,Less educated,2,no,no,no,yes,8,10,10,,yes
+GHP,Male,17,Bidar,GT3,Agriculture Worker,Less educated,1,no,no,no,yes,9,9,10,Low,yes
+GHP,Male,16,Bidar,LE3,Carpenter,Less educated,2,no,no,yes,no,8,9,9,Medium,yes
+GHP,Male,16,Bidar,GT3,Provision Business,Less educated,1,no,no,yes,no,14,13,13,Medium,yes
+GHP,Male,16,Belagavi,LE3,contractor,Educated,1,no,yes,yes,yes,14,14,14,High,yes
+GHP,Male,17,Belagavi,GT3, Truck Driver,Educated,4,no,yes,yes,yes,10,11,10,,yes
+GHP,female,16,Belagavi,GT3,Agriculture Worker,Educated,2,no,yes,yes,yes,14,13,14,Low,yes
+GHP,female,16,Belagavi,GT3,Carpenter,Educated,1,no,yes,yes,yes,17,16,16,Medium,yes
+GHP,Male,17,Belagavi,GT3,Provision Business,Educated,1,no,yes,yes,no,6,7,7,Medium,yes
+GHP,Male,16,Belagavi,LE3,contractor,Less educated,1,no,no,yes,yes,14,12,13,High,yes
+GHP,Male,17,Belagavi,LE3, Truck Driver,Educated,4,no,yes,yes,yes,10,8,9,,yes
+GHP,Female,16,Belagavi,GT3,Agriculture Worker,Educated,4,yes,yes,yes,yes,14,14,14,Low,yes
+GHP,Female,19,Belagavi,LE3,Carpenter,Less educated,3,no,no,yes,yes,12,13,13,Medium,yes
+GHP,Female,17,Belagavi,GT3,Provision Business,Educated,1,no,yes,no,yes,11,11,11,Medium,yes
+GHP,Female,20,Belagavi,GT3,contractor,Less educated,2,no,no,yes,yes,11,9,10,High,yes
+GHP,Female,17,Belagavi,LE3,contractor,Educated,3,no,yes,yes,yes,11,11,10,High,yes
+GHP,Male,17,Belagavi,GT3, Truck Driver,Educated,1,no,yes,no,yes,10,9,9,,yes
+GHP,Female,16,Belagavi,LE3,Agriculture Worker,Educated,2,no,yes,yes,yes,16,17,18,Low,yes
+GHP,Female,17,Belagavi,GT3,Carpenter,Educated,2,no,yes,yes,yes,15,17,17,Medium,yes
+GHP,Female,17,Belagavi,GT3,Provision Business,Less educated,2,no,no,yes,yes,11,9,10,Medium,yes
+GHP,Female,18,Belagavi,GT3,contractor,Educated,2,no,yes,yes,yes,7,7,7,High,yes
+GHP,Female,16,Belagavi,GT3, Truck Driver,Less educated,1,no,no,yes,yes,8,6,8,,yes
+GHP,Female,16,Belagavi,GT3,Agriculture Worker,Less educated,1,no,no,yes,yes,7,6,7,Low,yes
+GHP,Female,18,Belagavi,LE3,Carpenter,Less educated,2,yes,no,yes,yes,9,8,10,Medium,yes
+GHP,Female,16,Belagavi,GT3,Provision Business,Less educated,2,no,no,no,yes,14,16,16,Medium,yes
+GHP,Female,16,Belagavi,LE3,contractor,Less educated,1,no,no,yes,yes,14,14,15,High,yes
+GHP,Female,18,Belagavi,GT3, Truck Driver,Educated,2,no,yes,yes,yes,8,5,8,,yes
+GHP,Male,16,Belagavi,GT3,Agriculture Worker,Less educated,2,no,no,yes,yes,8,7,0,Low,No
+GHP,Female,16,Belagavi,LE3,Carpenter,Educated,2,no,yes,yes,yes,6,8,8,Medium,No
+GHP,Female,16,Belagavi,GT3,Provision Business,Educated,2,no,yes,yes,yes,8,10,10,Medium,No
+GHP,Female,16,Belagavi,GT3,contractor,Educated,2,no,yes,yes,yes,8,8,8,High,No
+GHP,Male,18,Belagavi,LE3, Truck Driver,Educated,4,no,yes,yes,no,5,6,6,,No
+GHP,Female,16,Belagavi,LE3,Agriculture Worker,Educated,2,no,yes,no,yes,7,9,8,Low,No
+GHP,Male,17,Belagavi,LE3,Carpenter,Educated,3,no,yes,yes,yes,15,14,16,Medium,No
+GHP,Female,17,Belagavi,GT3,Provision Business,Less educated,1,no,no,yes,yes,13,14,14,Medium,No
+GHP,Male,16,Belagavi,LE3,contractor,Less educated,3,no,no,yes,yes,10,9,10,High,No
+GHP,Female,17,Belagavi,GT3, Truck Driver,Educated,1,no,yes,yes,yes,9,9,9,,No
+GHP,Female,16,Bellari,LE3, Truck Driver,Educated,1,no,yes,yes,yes,11,11,11,,yes
+GHP,Male,17,Bellari,GT3, Truck Driver,Educated,1,no,yes,yes,yes,7,10,9,,yes
+GHP,Male,17,Bellari,GT3, Truck Driver,Less educated,2,no,no,yes,yes,10,10,10,,yes
+GHP,Male,16,Bellari,GT3, Truck Driver,Less educated,2,no,no,no,yes,9,7,8,,yes
+GHP,Female,16,Bellari,LE3, Truck Driver,Less educated,2,no,no,yes,yes,14,15,16,,yes
+GHP,Male,16,Bellari,LE3, Truck Driver,Educated,1,no,yes,yes,yes,11,12,12,,yes
+GHP,Male,15,Bellari,GT3, Truck Driver,Educated,2,no,yes,yes,yes,9,11,10,,yes
+GHP,Male,15,Bellari,LE3, Truck Driver,Educated,4,no,yes,yes,yes,13,14,14,,yes
+GHP,Male,15,Bellari,LE3, Truck Driver,Less educated,1,no,no,yes,yes,12,13,12,,yes
+GHP,Female,16,Bellari,LE3, Truck Driver,Educated,3,no,yes,no,yes,11,11,11,,yes
+GHP,Female,16,Bellari,LE3, Truck Driver,Educated,2,no,yes,yes,yes,9,10,10,,yes
+GHP,Female,17,Bellari,GT3, Truck Driver,Less educated,1,no,no,yes,yes,9,11,11,,yes
+GHP,Female,17,Bellari,GT3, Truck Driver,Less educated,2,yes,no,yes,yes,11,9,11,,yes
+GHP,Female,16,Bellari,GT3, Truck Driver,Educated,3,no,yes,yes,yes,10,11,12,,yes
+GHP,Male,17,Bellari,GT3, Truck Driver,Less educated,1,no,no,yes,yes,9,9,8,,yes
+GHP,Male,17,Bellari,LE3,Agriculture Worker,Less educated,1,no,no,yes,yes,12,11,12,Low,yes
+GHP,Male,17,Bellari,GT3,Carpenter,Educated,2,no,yes,no,yes,8,9,8,Medium,yes
+GHP,female,17,Bellari,GT3, Truck Driver,Educated,2,no,yes,yes,yes,13,15,16,,yes
+GHP,Male,16,Bellari,LE3,Agriculture Worker,Less educated,1,no,no,yes,yes,10,11,11,Low,yes
+GHP,female,17,Bellari,GT3,Carpenter,Less educated,2,no,no,yes,yes,11,10,11,Medium,yes
+GHP,female,17,Bellari,GT3, Truck Driver,Educated,2,yes,yes,no,yes,17,18,18,,yes
+GHP,Male,16,Kodagu,LE3,Agriculture Worker,Educated,2,no,yes,no,yes,12,13,13,Low,yes
+GHP,Male,17,Kodagu,GT3,Carpenter,Educated,2,no,yes,yes,yes,13,14,13,Medium,yes
+GHP,Male,19,Kodagu,GT3, Truck Driver,Educated,2,no,yes,yes,no,9,9,10,,yes
+GHP,Male,17,Kodagu,LE3,Agriculture Worker,Less educated,1,no,no,yes,yes,11,11,12,Low,yes
+GHP,Female,17,Kodagu,GT3,Carpenter,Educated,1,no,yes,yes,no,10,11,10,Medium,yes
+GHP,Female,16,Kodagu,GT3, Truck Driver,Educated,3,yes,yes,no,yes,13,14,13,,yes
+GHP,Male,16,Kodagu,LE3,Agriculture Worker,Less educated,1,no,no,yes,yes,9,10,11,Low,yes
+GHP,Female,17,Kodagu,GT3,Carpenter,Educated,2,no,yes,no,yes,7,9,10,Medium,yes
+GHP,Male,17,Kodagu,GT3, Truck Driver,Less educated,1,no,no,yes,no,8,13,10,,yes
+GHP,Male,18,Kodagu,GT3,Agriculture Worker,Educated,1,yes,yes,yes,yes,12,12,13,Low,yes
+GHP,Male,17,Kodagu,GT3,Carpenter,Educated,1,no,yes,no,yes,10,9,10,Medium,yes
+GHP,Male,18,Kodagu,LE3, Truck Driver,Educated,2,no,yes,yes,yes,10,9,10,,yes
+GHP,Female,16,Kodagu,LE3,Agriculture Worker,Less educated,2,no,no,yes,yes,11,13,12,Low,yes
+GHP,Male,17,Kodagu,GT3,Carpenter,Less educated,1,no,no,yes,yes,7,0,0,Medium,yes
+GHP,Male,16,Kodagu,GT3, Truck Driver,Less educated,1,no,no,yes,yes,11,9,10,,yes
+GHP,Male,16,Kodagu,LE3,Agriculture Worker,Less educated,1,no,no,yes,yes,10,10,9,Low,yes
+GHP,Male,18,Kodagu,GT3,Carpenter,Educated,1,no,yes,yes,no,9,7,9,Medium,yes
+GHP,Male,18,Kodagu,GT3, Truck Driver,Less educated,1,no,no,yes,no,4,0,0,,yes
+GHP,Male,19,Dharwad,GT3,Agriculture Worker,Less educated,1,no,no,yes,yes,6,11,9,Low,yes
+GHP,Male,18,Dharwad,GT3,Carpenter,Educated,2,no,yes,yes,no,4,8,8,Medium,yes
+GHP,Male,16,Dharwad,GT3, Truck Driver,Educated,1,no,yes,yes,yes,7,8,8,,yes
+GHP,Male,19,Dharwad,GT3,Agriculture Worker,Less educated,1,no,no,no,no,8,9,9,Low,yes
+GHP,Female,16,Dharwad,GT3,Carpenter,Educated,2,no,yes,yes,yes,5,5,7,Medium,yes
+GHP,Female,17,Dharwad,GT3, Truck Driver,Educated,1,no,yes,yes,yes,7,9,10,,yes
+GHP,Male,20,Dharwad,GT3,Agriculture Worker,Educated,1,no,yes,yes,no,8,11,10,Low,yes
+GHP,Female,18,Dharwad,GT3,Carpenter,Educated,1,no,yes,yes,yes,10,11,10,Medium,yes
+GHP,Male,18,Dharwad,GT3,Provision Business,Educated,1,no,yes,no,yes,9,10,11,Medium,yes
+GHP,Male,19,Dharwad,GT3,Hotel Business,Less educated,2,no,no,yes,yes,10,9,11,Medium,yes
+GHP,Male,17,Dharwad,GT3,Tailor,Educated,2,no,yes,yes,yes,8,9,10,,yes
+GHP,Male,18,Dharwad,LE3,Fish Harvesting,Less educated,1,no,no,yes,no,9,10,9,Low,yes
+GHP,Male,19,Dharwad,GT3,Water supply tanker,Educated,1,no,yes,yes,yes,8,9,10,,yes
+GHP,Female,18,Dharwad,GT3,House cleaning,Educated,2,no,yes,yes,yes,6,8,8,Low,yes
+GHP,Female,19,Dharwad,LE3,Farming,Educated,1,no,yes,yes,no,6,8,7,Low,yes
+GHP,Female,18,Dharwad,GT3,Self Employee,Less educated,1,no,no,yes,no,8,6,0,Medium,yes
+GHP,Female,17,Chikkaballapura,GT3, Truck Driver,Educated,1,no,yes,yes,yes,10,11,11,,yes
+GHP,Female,17,Chikkaballapura,LE3,Agriculture Worker,Educated,3,no,yes,yes,no,8,7,8,Low,yes
+GHP,Female,17,Chikkaballapura,GT3,Carpenter,Educated,2,yes,yes,yes,yes,8,8,0,Medium,yes
+GHP,Female,18,Chikkaballapura,LE3,Provision Business,Educated,2,no,yes,yes,yes,7,6,8,Medium,yes
+GHP,Female,17,Chikkaballapura,GT3,Hotel Business,Educated,1,no,yes,yes,yes,8,10,9,Medium,yes
+GHP,Female,17,Chikkaballapura,LE3,Tailor,Less educated,1,no,no,yes,yes,7,10,10,,yes
+GHP,Female,18,Chikkaballapura,GT3,Fish Harvesting,Less educated,2,no,no,yes,yes,7,8,7,Low,yes
+GHP,Female,18,Chikkaballapura,GT3,Water supply tanker,Less educated,2,no,no,no,yes,12,13,14,,yes
+GHP,Female,17,Chikkaballapura,GT3,House cleaning,Educated,1,no,yes,yes,yes,11,12,13,Low,yes
+GHP,Female,18,Chikkaballapura,LE3, Truck Driver,Less educated,2,no,no,yes,yes,12,13,14,,yes
+GHP,Female,18,Chikkaballapura,GT3,Agriculture Worker,Less educated,2,no,no,no,yes,18,18,18,Low,yes
+GHP,Male,18,Chikkaballapura,LE3,Carpenter,Educated,1,no,yes,yes,yes,17,17,17,Medium,No
+Govt school ,female,17,Chikkaballapura,GT3,Provision Business,Educated,2,no,yes,yes,yes,17,18,18,Medium,No
+Carmel,female,18,Chikkaballapura,GT3,Hotel Business,Less educated,2,no,no,yes,yes,9,0,0,Medium,No
+SVCS,Male,18,Chikkaballapura,LE3,Tailor,Educated,1,no,yes,no,yes,10,11,11,,No
+Jeevodaya,Male,18,Chikkaballapura,GT3,Fish Harvesting,Educated,1,no,yes,yes,yes,12,13,14,Low,No
+RVPB,Male,17,Chikkaballapura,GT3,Water supply tanker,Less educated,1,no,no,no,no,12,13,14,,No
+HHS,female,18,Chikkaballapura,GT3,House cleaning,Educated,2,no,yes,no,yes,8,8,10,Low,yes
+VVHPS,female,18,Chikkaballapura,LE3, Truck Driver,Less educated,3,no,no,yes,yes,11,12,13,,yes
+Govt school ,female,18,Chikkaballapura,LE3,Agriculture Worker,Less educated,2,no,no,yes,yes,5,0,0,Low,yes
+Carmel,female,18,Chikkaballapura,GT3,Carpenter,Less educated,2,no,no,yes,no,9,10,10,Medium,yes
+SVCS,female,19,Dakshina kannada,GT3,Provision Business,Less educated,1,no,no,yes,no,5,0,0,Medium,yes
+Jeevodaya,female,17,Dakshina kannada,GT3,Hotel Business,Less educated,4,no,no,yes,yes,18,18,18,Medium,yes
+RVPB,female,17,Dakshina kannada,LE3,Tailor,Less educated,2,no,no,yes,yes,11,11,12,,yes
+HHS,female,18,Dakshina kannada,LE3,Fish Harvesting,Less educated,2,no,no,yes,yes,8,10,11,Low,yes
+VVHPS,female,18,Dakshina kannada,GT3,Water supply tanker,Educated,2,no,yes,yes,no,11,11,12,,yes
+Govt school ,female,19,Dakshina kannada,GT3,House cleaning,Educated,2,no,yes,yes,no,8,0,0,Low,yes
+Carmel,female,18,Dakshina kannada,GT3, Truck Driver,Less educated,3,no,no,yes,yes,14,14,15,,yes
+SVCS,Male,17,Dakshina kannada,GT3,Agriculture Worker,Educated,2,no,yes,no,yes,10,11,11,Low,yes
+Jeevodaya,female,18,Dakshina kannada,GT3,Carpenter,Educated,2,no,yes,yes,yes,10,10,10,Medium,yes
+RVPB,female,17,Dakshina kannada,GT3,Provision Business,Educated,2,no,yes,yes,yes,12,12,12,Medium,yes
+GHP,female,17,Dakshina kannada,LE3,Hotel Business,Less educated,2,no,no,yes,yes,15,14,15,Medium,yes
+GHP,Male,18,Dakshina kannada,LE3,Tailor,Less educated,1,no,no,no,yes,14,13,14,,yes
+GHP,female,18,Dakshina kannada,LE3,Fish Harvesting,Less educated,3,no,no,yes,yes,19,17,18,Low,yes
+GHP,female,18,Dakshina kannada,LE3,Water supply tanker,Less educated,2,no,no,yes,yes,16,15,15,,yes
+GHP,female,18,Dakshina kannada,GT3,House cleaning,Educated,2,no,yes,yes,yes,13,12,13,Low,yes
+GHP,female,17,Dakshina kannada,LE3, Truck Driver,Educated,2,no,yes,yes,yes,15,14,15,,yes
+GHP,female,17,Dakshina kannada,GT3,Agriculture Worker,Less educated,2,no,no,no,yes,13,13,13,Low,yes
+GHP,Male,18,Dakshina kannada,GT3,Carpenter,Educated,2,no,yes,yes,yes,8,10,9,Medium,yes
+GHP,Male,18,Dakshina kannada,LE3,Provision Business,Less educated,3,no,no,yes,yes,15,16,16,Medium,yes
+GHP,female,17,Dakshina kannada,GT3,Hotel Business,Educated,1,no,yes,yes,yes,8,8,9,Medium,yes
+GHP,female,18,Dakshina kannada,GT3,Tailor,Educated,1,no,yes,yes,yes,10,10,10,,yes
+GHP,female,18,Dakshina kannada,GT3,Fish Harvesting,Educated,2,no,yes,no,yes,7,5,0,Low,yes
+GHP,Male,18,Dakshina kannada,LE3,Water supply tanker,Educated,1,no,yes,yes,no,9,10,10,,yes
+GHP,female,17,chikkaMangaluru,GT3,House cleaning,Less educated,3,no,no,yes,yes,10,11,12,Low,yes
+GHP,female,17,chikkaMangaluru,GT3, Truck Driver,Less educated,1,no,no,yes,yes,7,8,9,,yes
+GHP,female,18,chikkaMangaluru,LE3,Agriculture Worker,Less educated,3,no,no,yes,yes,15,17,17,Low,yes
+GHP,female,18,chikkaMangaluru,GT3,Carpenter,Less educated,3,no,no,yes,yes,10,11,12,Medium,yes
+GHP,female,19,chikkaMangaluru,GT3,Provision Business,Educated,2,no,yes,yes,yes,7,8,9,Medium,yes
+GHP,female,18,chikkaMangaluru,LE3,Hotel Business,Less educated,2,no,no,yes,yes,13,14,14,Medium,yes
+GHP,female,18,chikkaMangaluru,GT3,Tailor,Less educated,2,no,no,yes,yes,16,16,16,,yes
+GHP,female,17,chikkaMangaluru,GT3,Fish Harvesting,Educated,2,no,yes,no,yes,8,9,9,Low,yes
+GHP,Male,18,chikkaMangaluru,GT3,Water supply tanker,Less educated,2,no,no,no,yes,17,18,19,,No
+GHP,Male,18,chikkaMangaluru,GT3,House cleaning,Less educated,1,no,no,no,yes,7,7,0,Low,No
+GHP,Male,17,chikkaMangaluru,GT3, Truck Driver,Less educated,2,no,no,yes,yes,14,15,16,,No
+GHP,Male,19,chikkaMangaluru,GT3,Agriculture Worker,Less educated,1,no,no,yes,yes,5,8,0,Low,No
+GHP,Male,18,chikkaMangaluru,GT3,Carpenter,Less educated,1,no,no,yes,yes,7,7,0,Medium,No
+GHP,Male,18,chikkaMangaluru,GT3,Provision Business,Less educated,3,no,no,yes,yes,14,17,15,Medium,No
+GHP,female,17,chikkaMangaluru,GT3,Hotel Business,Less educated,2,no,no,yes,yes,6,9,11,Medium,No
+GHP,female,18,chikkaMangaluru,GT3,Tailor,Educated,1,no,yes,yes,yes,7,9,10,,No
+GHP,female,19,chikkaMangaluru,GT3,Fish Harvesting,Less educated,3,no,no,no,yes,10,11,10,Low,No
+GHP,female,18,chikkaMangaluru,LE3,Water supply tanker,Educated,2,no,yes,yes,yes,15,15,16,,No
+GHP,female,18,chikkaMangaluru,GT3,Water supply tanker,Less educated,2,no,no,yes,yes,11,12,9,,No
+GHP,Male,17,chikkaMangaluru,LE3,Water supply tanker,Less educated,1,no,no,no,yes,10,10,10,,No
+GHP,Male,18,chikkaMangaluru,LE3,Water supply tanker,Less educated,1,no,no,no,yes,10,11,11,,No
