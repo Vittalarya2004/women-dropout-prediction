@@ -3,7 +3,11 @@ import pandas as pd
 import joblib
 
 # Load Model
-model = joblib.load("model.pkl")
+try:
+    model = joblib.load("model.pkl")
+except Exception as e:
+    st.exception(e)
+    st.stop()
 
 # Page Config
 st.set_page_config(
@@ -58,14 +62,14 @@ st.markdown("""
 
 st.markdown("""
 <h1 style='text-align:center;
-color:#1e293b;
+color:#0f172a;
 font-size:48px;
 font-weight:900;'>
 🎓 Women Dropout Prediction System
 </h1>
 
 <h3 style='text-align:center;
-color:#000000;
+color:#1e293b;
 font-weight:bold;'>
 Predicting
 <span style='color:#ff1493;'>Female Student</span>
@@ -92,10 +96,6 @@ with c4:
     st.metric("🎯 Accuracy", "80.8%")
 
 st.markdown("---")
-
-# Input Form
-
-col1, col2 = st.columns(2)
 
 # Input Form
 
@@ -295,4 +295,4 @@ if st.button("🔍 Predict Dropout Risk"):
 
     except Exception as e:
 
-        st.error(f"Error: {e}")
+        st.exception(e)
